@@ -1,0 +1,25 @@
+#MY SQL DATABASE
+MYSQL_USER = 'root'
+MYSQL_PASSWORD = 'Pramod%40123'
+MYSQL_HOST = 'localhost'
+MYSQL_PORT = 3306
+MYSQL_DATABASE = 'test_db'
+
+# #SSMS DATABASE
+# SSMS_SERVER = r'PRAMOD\\SQLEXPRESS'   # instance name
+# SSMS_DATABASE = 'stagging_db'
+# # SSMS_DATABASE_TRG = 'EDW_DB'
+# SSMS_DRIVER = 'ODBC Driver 17 for SQL Server'
+# SSMS_TRUSTED_CONNECTION = 'yes'
+# # If using SQL Authentication instead of Windows Auth
+# SSMS_USERNAME = None
+# SSMS_PASSWORD = None
+
+# SSMS DATABASE
+SSMS_SERVER = r'PRAMOD\SQLEXPRESS'
+SSMS_DATABASE = 'stagging_db'
+SSMS_DATABASE_TGT = 'EDW_DB'
+SSMS_DRIVER = 'ODBC Driver 17 for SQL Server'
+SSMS_TRUSTED_CONNECTION = 'yes'
+SSMS_USERNAME = None
+SSMS_PASSWORD = None

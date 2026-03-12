@@ -1,0 +1,202 @@
+[
+  {
+    "supplier_id": 1,
+    "supplier_name": "ABC Distributors",
+    "contact_name": "John Doe",
+    "contact_email": "johndoe@abcdist.com",
+    "contact_phone": "+1-555-0100",
+    "country": "USA",
+    "rating": 4.8,
+    "last_order_date": "2024-11-20"
+  },
+  {
+    "supplier_id": 2,
+    "supplier_name": "Global Goods Inc.",
+    "contact_name": "Jane Smith",
+    "contact_email": "janesmith@globalgoods.com",
+    "contact_phone": "+1-555-0200",
+    "country": "Canada",
+    "rating": 4.6,
+    "last_order_date": "2024-11-18"
+  },
+  {
+    "supplier_id": 3,
+    "supplier_name": "TechSource Ltd.",
+    "contact_name": "Michael Brown",
+    "contact_email": "michael@techsource.com",
+    "contact_phone": "+44-20-1234-5678",
+    "country": "UK",
+    "rating": 4.7,
+    "last_order_date": "2024-11-15"
+  },
+  {
+    "supplier_id": 4,
+    "supplier_name": "ElectroHub",
+    "contact_name": "Emily Davis",
+    "contact_email": "emily@electrohub.com",
+    "contact_phone": "+61-2-9876-5432",
+    "country": "Australia",
+    "rating": 4.5,
+    "last_order_date": "2024-11-10"
+  },
+  {
+    "supplier_id": 5,
+    "supplier_name": "Prime Electronics",
+    "contact_name": "David Wilson",
+    "contact_email": "david@primeelectronics.com",
+    "contact_phone": "+91-98765-43210",
+    "country": "India",
+    "rating": 4.9,
+    "last_order_date": "2024-11-08"
+  },
+  {
+    "supplier_id": 6,
+    "supplier_name": "Nordic Supplies",
+    "contact_name": "Olivia Hansen",
+    "contact_email": "olivia@nordicsupplies.com",
+    "contact_phone": "+46-8-123-4567",
+    "country": "Sweden",
+    "rating": 4.4,
+    "last_order_date": "2024-11-05"
+  },
+  {
+    "supplier_id": 7,
+    "supplier_name": "Asia Trade Co.",
+    "contact_name": "Wei Zhang",
+    "contact_email": "wei@asiatrade.com",
+    "contact_phone": "+86-10-1234-5678",
+    "country": "China",
+    "rating": 4.6,
+    "last_order_date": "2024-11-03"
+  },
+  {
+    "supplier_id": 8,
+    "supplier_name": "EuroTech GmbH",
+    "contact_name": "Hans Müller",
+    "contact_email": "hans@eurotech.de",
+    "contact_phone": "+49-30-123456",
+    "country": "Germany",
+    "rating": 4.7,
+    "last_order_date": "2024-10-30"
+  },
+  {
+    "supplier_id": 9,
+    "supplier_name": "Pacific Retailers",
+    "contact_name": "Sophia Lee",
+    "contact_email": "sophia@pacificretail.com",
+    "contact_phone": "+82-2-1234-5678",
+    "country": "South Korea",
+    "rating": 4.5,
+    "last_order_date": "2024-10-28"
+  },
+  {
+    "supplier_id": 10,
+    "supplier_name": "MiddleEast Traders",
+    "contact_name": "Omar Ali",
+    "contact_email": "omar@metraders.com",
+    "contact_phone": "+971-4-123-4567",
+    "country": "UAE",
+    "rating": 4.3,
+    "last_order_date": "2024-10-25"
+  },
+  {
+    "supplier_id": 11,
+    "supplier_name": "Southern Supplies",
+    "contact_name": "Lucas Silva",
+    "contact_email": "lucas@southernsupplies.com",
+    "contact_phone": "+55-11-98765-4321",
+    "country": "Brazil",
+    "rating": 4.4,
+    "last_order_date": "2024-10-22"
+  },
+  {
+    "supplier_id": 12,
+    "supplier_name": "Africa Trade Links",
+    "contact_name": "Amina Hassan",
+    "contact_email": "amina@africatrade.com",
+    "contact_phone": "+254-20-123456",
+    "country": "Kenya",
+    "rating": 4.2,
+    "last_order_date": "2024-10-20"
+  },
+  {
+    "supplier_id": 13,
+    "supplier_name": "Iberia Imports",
+    "contact_name": "Carlos Ruiz",
+    "contact_email": "carlos@iberiaimports.com",
+    "contact_phone": "+34-91-123-4567",
+    "country": "Spain",
+    "rating": 4.6,
+    "last_order_date": "2024-10-18"
+  },
+  {
+    "supplier_id": 14,
+    "supplier_name": "Alpine Wholesale",
+    "contact_name": "Lukas Steiner",
+    "contact_email": "lukas@alpinewholesale.com",
+    "contact_phone": "+41-44-123-4567",
+    "country": "Switzerland",
+    "rating": 4.8,
+    "last_order_date": "2024-10-15"
+  },
+  {
+    "supplier_id": 15,
+    "supplier_name": "Baltic Exporters",
+    "contact_name": "Anna Petrova",
+    "contact_email": "anna@balticexport.com",
+    "contact_phone": "+372-123-4567",
+    "country": "Estonia",
+    "rating": 4.3,
+    "last_order_date": "2024-10-12"
+  },
+  {
+    "supplier_id": 16,
+    "supplier_name": "Mediterranean Goods",
+    "contact_name": "Marco Rossi",
+    "contact_email": "marco@medgoods.com",
+    "contact_phone": "+39-06-123-4567",
+    "country": "Italy",
+    "rating": 4.7,
+    "last_order_date": "2024-10-10"
+  },
+  {
+    "supplier_id": 17,
+    "supplier_name": "Eastern Europe Supply",
+    "contact_name": "Ivan Novak",
+    "contact_email": "ivan@easteuropesupply.com",
+    "contact_phone": "+420-123-456-789",
+    "country": "Czech Republic",
+    "rating": 4.5,
+    "last_order_date": "2024-10-08"
+  },
+  {
+    "supplier_id": 18,
+    "supplier_name": "Scandi Retail Group",
+    "contact_name": "Erik Johansson",
+    "contact_email": "erik@scandiretail.com",
+    "contact_phone": "+47-21-123-456",
+    "country": "Norway",
+    "rating": 4.6,
+    "last_order_date": "2024-10-05"
+  },
+  {
+    "supplier_id": 19,
+    "supplier_name": "Island Traders",
+    "contact_name": "Liam O'Connor",
+    "contact_email": "liam@islandtraders.ie",
+    "contact_phone": "+353-1-123-4567",
+    "country": "Ireland",
+    "rating": 4.4,
+    "last_order_date": "2024-10-03"
+  },
+  {
+    "supplier_id": 20,
+    "supplier_name": "Asia Pacific Exports",
+    "contact_name": "Yuki Tanaka",
+    "contact_email": "yuki@apexports.jp",
+    "contact_phone": "+81-3-1234-5678",
+    "country": "Japan",
+    "rating": 4.9,
+    "last_order_date": "2024-10-01"
+  }
+]
